@@ -220,3 +220,5 @@ Topbar check action marks all unread messages in selected IMAP mailboxes as read
 Active sessions (Settings): device/browser labels, sign-in/last-active timestamps in Dhaka time, connection IP, current device marker and CSRF-protected single/all-other revocation. Raw PHP session IDs and registry tokens are never displayed. Registry stores token hashes; legacy authenticated sessions are enrolled on next use. Revocation applies on the next authenticated request. IP is not an exact location. The registry is not included in portable backup exports. Host test: php tests/sessions.php. PHP runtime execution still requires host verification.
 
 Active sessions moved from Settings into ME account menu → Active sessions, with a dedicated responsive page. Sign out remains in the same account menu.
+
+by Ahmed Afnan
