@@ -221,4 +221,4 @@ Active sessions (Settings): device/browser labels, sign-in/last-active timestamp
 
 Active sessions moved from Settings into ME account menu → Active sessions, with a dedicated responsive page. Sign out remains in the same account menu.
 
-by Ahmed Afnan
+by Ahmed Afnan <3
